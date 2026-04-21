@@ -21,23 +21,23 @@ python3.11 -m venv venv
 source venv/bin/activate
 ```
 
-'''bash
+```bash
 pip install -r requirements.txt
-'''
+```
 
 For MNIST dataset:
 
-'''bash
+```bash
 python examples/cluster_mnist.py
-'''
+```
 
 if you want to use your own dataset, you can use the following code:
 
 keep the dataset in .csv format in Data folder and make sure the last column is the label.
 
-'''bash
+```bash
 python examples/all_datas_in_one.py
-'''
+```
 
 In examples folder you can find the results of the experiments. 
 
